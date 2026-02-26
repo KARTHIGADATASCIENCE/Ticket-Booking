@@ -62,8 +62,6 @@ services:
       - CELERY_RESULT_BACKEND=redis://redis:6379/0
       - SMTP_HOST=smtp.gmail.com
       - SMTP_PORT=465
-      - SMTP_USER=karthigakannaiyan123@gmail.com
-      - SMTP_PASS=9894598315k@6
     depends_on:
       - db
       - redis
